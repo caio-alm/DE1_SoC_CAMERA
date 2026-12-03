@@ -1,3 +1,4 @@
+**Authors: Caio Almendra Ferreira and Yasmin Cani Viviani**
 # DE1_SoC_CAMERA — Integração da Câmera TRDB-D5M na Placa DE1-SoC
 
 Projeto em Verilog HDL para aquisição, processamento em tempo real e exibição VGA de vídeo capturado pela câmera digital de 5 MP [Terasic TRDB-D5M](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=68&No=281&PartNo=3) na placa [Terasic DE1-SoC](https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=205&No=836&PartNo=2) (FPGA Cyclone V `5CSEMA5F31C6`).
