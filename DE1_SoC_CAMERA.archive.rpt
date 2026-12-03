@@ -1,0 +1,108 @@
+Archive Project report for DE1_SoC_CAMERA
+Tue Dec 01 18:09:48 2026
+Quartus II 64-Bit Version 13.1.0 Build 162 10/23/2013 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Archive Project Summary
+  3. Archive Project Messages
+  4. Files Archived
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------+
+; Archive Project Summary                                        ;
++------------------------+---------------------------------------+
+; Archive Project Status ; Successful - Tue Dec 01 18:09:48 2026 ;
+; Revision Name          ; DE1_SoC_CAMERA                        ;
+; Top-level Entity Name  ; DE1_SoC_CAMERA                        ;
+; Family                 ; Cyclone V                             ;
++------------------------+---------------------------------------+
+
+
++--------------------------+
+; Archive Project Messages ;
++--------------------------+
+Info: File Set 'Source control' contains:
+    Info: Project source and settings files
+    Info: Automatically detected source files
+Info: ----------------------------------------------------------
+Info: ----------------------------------------------------------
+Info: Generated archive 'C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/DE1_SoC_CAMERA.qar'
+Info: ----------------------------------------------------------
+Info: ----------------------------------------------------------
+Info: Generated report 'DE1_SoC_CAMERA.archive.rpt'
+Info (23030): Evaluation of Tcl script c:/altera/13.1/quartus/common/tcl/apps/qpm/qar.tcl was successful
+Info: Quartus II 64-Bit Shell was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4497 megabytes
+    Info: Processing ended: Tue Dec 01 18:09:48 2026
+    Info: Elapsed time: 00:00:04
+    Info: Total CPU time (on all processors): 00:00:02
+
+
++-----------------------------------------------------------+
+; Files Archived                                            ;
++-----------------------------------------------------------+
+; File Name                                                 ;
++-----------------------------------------------------------+
+; db/DE1_SoC_CAMERA.cmp.hdb                                 ;
+; db/DE1_SoC_CAMERA.db_info                                 ;
+; DE1_SoC_CAMERA.qpf                                        ;
+; DE1_SoC_CAMERA.qsf                                        ;
+; DE1_SoC_CAMERA.sdc                                        ;
+; DE1_SoC_CAMERA.v                                          ;
+; DE1_SoC_CAMERA_assignment_defaults.qdf                    ;
+; incremental_db/compiled_partitions/DE1_SoC_CAMERA.db_info ;
+; Sdram_Control/command.v                                   ;
+; Sdram_Control/control_interface.v                         ;
+; Sdram_Control/sdr_data_path.v                             ;
+; Sdram_Control/Sdram_Control.v                             ;
+; Sdram_Control/Sdram_Params.h                              ;
+; Sdram_Control/Sdram_RD_FIFO.qip                           ;
+; Sdram_Control/Sdram_RD_FIFO.v                             ;
+; Sdram_Control/Sdram_WR_FIFO.qip                           ;
+; Sdram_Control/Sdram_WR_FIFO.v                             ;
+; v/CCD_Capture.v                                           ;
+; v/I2C_CCD_Config.v                                        ;
+; v/I2C_Controller.v                                        ;
+; v/Line_Buffer1.bsf                                        ;
+; v/Line_Buffer1.qip                                        ;
+; v/Line_Buffer1.v                                          ;
+; v/RAW2RGB.v                                               ;
+; v/Reset_Delay.v                                           ;
+; v/sdram_pll.cmp                                           ;
+; v/sdram_pll.qip                                           ;
+; v/sdram_pll.sip                                           ;
+; v/sdram_pll.spd                                           ;
+; v/sdram_pll.v                                             ;
+; v/sdram_pll/sdram_pll_0002.qip                            ;
+; v/sdram_pll/sdram_pll_0002.v                              ;
+; v/sdram_pll_sim/sdram_pll.vo                              ;
+; v/SEG7_LUT.v                                              ;
+; v/SEG7_LUT_6.v                                            ;
+; v/VGA_Controller.v                                        ;
++-----------------------------------------------------------+
+
+

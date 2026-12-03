@@ -1,0 +1,47 @@
+Quartus II Archive log --	C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/DE1_SoC_CAMERA.qarlog
+
+Archive:	C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/DE1_SoC_CAMERA.qar
+Date:		Tue Dec 01 18:09:48 2026
+Quartus II 64-Bit		13.1.0 Build 162 10/23/2013 SJ Web Edition
+
+	=========== Files Selected: ===========
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/DE1_SoC_CAMERA.qpf
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/DE1_SoC_CAMERA.qsf
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/DE1_SoC_CAMERA.sdc
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/DE1_SoC_CAMERA.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/DE1_SoC_CAMERA_assignment_defaults.qdf
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/Sdram_Control/Sdram_Control.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/Sdram_Control/Sdram_Params.h
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/Sdram_Control/Sdram_RD_FIFO.qip
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/Sdram_Control/Sdram_RD_FIFO.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/Sdram_Control/Sdram_WR_FIFO.qip
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/Sdram_Control/Sdram_WR_FIFO.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/Sdram_Control/command.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/Sdram_Control/control_interface.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/Sdram_Control/sdr_data_path.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/db/DE1_SoC_CAMERA.cmp.hdb
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/db/DE1_SoC_CAMERA.db_info
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/incremental_db/compiled_partitions/DE1_SoC_CAMERA.db_info
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/CCD_Capture.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/I2C_CCD_Config.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/I2C_Controller.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/Line_Buffer1.bsf
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/Line_Buffer1.qip
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/Line_Buffer1.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/RAW2RGB.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/Reset_Delay.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/SEG7_LUT.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/SEG7_LUT_6.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/VGA_Controller.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/sdram_pll.cmp
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/sdram_pll.qip
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/sdram_pll.sip
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/sdram_pll.spd
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/sdram_pll.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/sdram_pll/sdram_pll_0002.qip
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/sdram_pll/sdram_pll_0002.v
+C:/Users/Caioa/hdl_projects/DE1_SoC_D5M_GPIO1/DE1_SoC_CAMERA/v/sdram_pll_sim/sdram_pll.vo
+	======= Total: 36 files to archive =======
+
+	================ Status: ===============
+All files archived successfully.
